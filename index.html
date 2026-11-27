@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <!-- umum e -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f2">
+  <title>DTabung - Atur keuangan bulanan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- header -->
+  <header class="topbar">
+    <a class="brand" href="#beranda" aria-label="DTabung, beranda">
+      <span class="brand-mark">D</span><span>D<span class="brand-light">Tabung</span></span>
+    </a>
+    <span class="top-note"><span class="live-dot"></span> Rencana keuangan bulanan</span>
+  </header>
+
+  <!-- tampilan akhir -->
+  <main class="shell" id="beranda">
+    <section class="intro">
+      <div class="intro-copy">
+        <p class="eyebrow">LEBIH TENANG MENGATUR UANG</p>
+        <h1>Uangmu punya<br><span>rencana.</span></h1>
+        <p class="intro-text">Jawab beberapa pertanyaan singkat untuk melihat gambaran keuangan bulananmu.</p>
+      </div>
+      <div class="intro-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card"><span class="art-label">Rencana bulan ini</span><span class="art-value">*</span><div class="art-line"><i></i></div><div class="art-caption">Sedikit demi sedikit,<br>jadi berarti.</div></div>
+        <div class="art-spark spark-one">*</div><div class="art-spark spark-two">*</div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <div id="app-view" aria-live="polite"></div>
+    <footer>Dtabung.</footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
